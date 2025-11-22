@@ -1,0 +1,5 @@
+<h2>Login</h2>
+<input #username placeholder="Usuario" />
+<input #password type="password" placeholder="Contraseña" />
+<button (click)="login(username.value, password.value)">Entrar</button>
+<p *ngIf="error" style="color: red">Credenciales incorrectas</p>

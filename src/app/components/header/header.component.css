@@ -1,0 +1,112 @@
+/* --------- NAVBAR GENERAL --------- */
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1rem;
+  background: linear-gradient(135deg, #1e1f29, #2c2e3a);
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  align-items: center;
+  justify-content: space-around;
+
+  transition: all 0.3s ease;
+}
+ul li {
+  flex: 1;
+}
+/* --------- LINKS --------- */
+ul li a {
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  color: #e5e7eb;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+  display: block;
+  text-align: center;
+}
+
+/* --------- HOVER --------- */
+ul li a:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+}
+
+/* --------- ACTIVE LINK --------- */
+ul li a.active,
+ul li a.router-link-active {
+  background: #4f46e5;
+  color: white;
+  box-shadow: 0 3px 8px rgba(79, 70, 229, 0.4);
+}
+
+/* ------------------------------------------------------------- */
+/* --------- RESPONSIVE --------- */
+/* ------------------------------------------------------------- */
+
+/* ——————— Tablet (hasta 900px) ——————— */
+@media (max-width: 900px) {
+  ul {
+    gap: 0.7rem;
+    padding: 0.8rem 1.2rem;
+  }
+
+  ul li a {
+    font-size: 0.9rem;
+    padding: 0.55rem 1rem;
+  }
+}
+
+/* ——————— Móvil (hasta 700px) ——————— */
+@media (max-width: 1120px) {
+  ul {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.7rem;
+    padding: 1rem;
+  }
+
+  ul li {
+    width: 100%;
+  }
+
+  ul li a {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+  }
+}
+
+/* ——————— Móvil pequeño (hasta 450px) ——————— */
+@media (max-width: 450px) {
+  ul {
+    padding: 0.8rem;
+    border-radius: 8px;
+  }
+
+  ul li a {
+    font-size: 0.95rem;
+    padding: 0.7rem;
+  }
+  /* --- FIX para que no se rompa entre 1118px y 906px --- */
+  @media (max-width: 1118px) and (min-width: 906px) {
+    ul {
+      gap: 0.6rem;
+      padding: 0.8rem 1.5rem;
+    }
+
+    ul li a {
+      font-size: 0.85rem;
+      padding: 0.5rem 0.9rem;
+    }
+  }
+}

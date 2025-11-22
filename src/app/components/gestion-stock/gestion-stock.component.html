@@ -1,0 +1,12 @@
+<ul>
+  @for (producto of productos; track $index ) {
+  <li>
+    <span>{{ producto.nombre }} - {{ producto.cantidad }}</span>
+
+    <div class="acciones">
+      <button (click)="sumarStock(producto)">+</button>
+      <button (click)="restarStock(producto)">-</button>
+    </div>
+  </li>
+  }
+</ul>

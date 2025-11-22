@@ -1,0 +1,37 @@
+.pipes-card {
+  background: #ffffff;
+  padding: 1.5rem 2rem;
+  border-radius: 14px;
+
+  border: 1px solid #e6e6e6;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+
+  max-width: 600px;
+  margin: 2rem auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Título */
+.titulo {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+}
+
+/* Elementos individuales */
+.item {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+/* El valor formateado */
+.item span {
+  font-weight: 600;
+  color: #222;
+}

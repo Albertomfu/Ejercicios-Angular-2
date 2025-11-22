@@ -1,0 +1,31 @@
+:root {
+  --bg: #fafafa;
+  --text: #1d1f22;
+  --muted: #5f6570;
+}
+
+/* Contenedor */
+.about-container {
+  max-width: 680px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  font-family: Inter, system-ui, sans-serif;
+}
+
+/* Título */
+h1 {
+  margin: 0 0 1rem 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+/* Texto */
+p {
+  margin: 0 0 1rem 0;
+  color: var(--muted);
+  line-height: 1.6;
+}

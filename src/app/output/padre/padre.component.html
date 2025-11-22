@@ -1,0 +1,7 @@
+<h2>Padre</h2>
+<div>
+  Mensaje recibido del hijo: <strong>{{ mensajeRecibido }}</strong>
+</div>
+<hr />
+
+<app-hijo (mensajeParaPadre)="mostrarMensaje($event)"></app-hijo>

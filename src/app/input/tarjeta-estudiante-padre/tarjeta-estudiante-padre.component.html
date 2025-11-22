@@ -1,0 +1,13 @@
+<div class="contenedor">
+  <h1>📚 Lista de Estudiantes</h1>
+  <div class="lista-tarjetas">
+    <app-tarjeta-estudiante
+      *ngFor="let estudiante of estudiantes"
+      [nombre]="estudiante.nombre"
+      [edad]="estudiante.edad"
+      [curso]="estudiante.curso"
+      [foto]="estudiante.foto"
+    >
+    </app-tarjeta-estudiante>
+  </div>
+</div>

@@ -1,0 +1,61 @@
+:root {
+  --bg: #f2f5fa;
+  --text: #1d1f22;
+  --muted: #6a7280;
+  --accent: #4f46e5;
+  --accent-hover: #4338ca;
+  --white: #ffffff;
+}
+
+/* Contenedor principal */
+.home-container {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg);
+  padding: 2rem;
+  text-align: center;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+/* Caja de contenido */
+.content {
+  max-width: 600px;
+  background: var(--white);
+  padding: 2rem 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Título */
+h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+/* Párrafo */
+p {
+  margin: 1rem 0 1.5rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* Botón */
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  background: var(--accent);
+  color: var(--white);
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background: var(--accent-hover);
+  transform: translateY(-3px);
+}

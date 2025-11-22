@@ -1,0 +1,5 @@
+<h1>Ejemplo de Input con signals</h1>
+
+@for (persona of personas; track persona.nombre) {
+<app-tarjeta [nombre]="persona.nombre" [edad]="persona.edad"> </app-tarjeta>
+}

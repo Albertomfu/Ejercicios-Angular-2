@@ -1,0 +1,21 @@
+<div class="pipes-card">
+  <h2 class="titulo">Ejemplos de Pipes en Angular</h2>
+
+  <p class="item">
+    Hoy es: <span>{{ hoy | date : "fullDate" }}</span>
+  </p>
+
+  <p class="item">
+    Mensaje en mayúsculas: <span>{{ mensaje | uppercase }}</span>
+  </p>
+
+  <p class="item">
+    Precio formateado con moneda:
+    <span>{{ precio | currency : "EUR" : "symbol" : "1.2-2" }}</span>
+  </p>
+
+  <p class="item">
+    Hoy en mayúsculas:
+    <span>{{ hoy | date : "fullDate" | uppercase }}</span>
+  </p>
+</div>
